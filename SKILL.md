@@ -3,6 +3,16 @@ name: reasonix
 description: Reasonix 编程助手。当用户需要写代码、开发项目、生成/修改/调试代码、架构设计、后端/前端/脚本开发、Python/JS/Go/Java 等编程任务时，必须使用本技能。调用 npx reasonix run 执行编程任务。非代码任务不要用。
 metadata: {"openclaw": {"requires": {"anyBins": ["npx"]}}}
 user-invocable: true
+
+## 🚫 When NOT To Use
+- 用户只需要思维框架/决策分析而不需要执行代码 → 用 `thinking-tools`
+- 用户只需要文档格式转换（docx/pptx/xlsx 互转）→ 用对应的文档 skill
+- 非编程任务、非结构化任务（聊天、查询、阅读）→ 不需要触发
+
+## 🔗 Related Skills
+- **thinking-tools**: 提供认知偏差检查/决策框架等思维引导，reasonix 只执行编程
+- **docs-aware-coding**: 与 reasonix 配合使用，先查文档再执行代码
+- **docx/pptx/xlsx**: 文档操作不是编程任务，reasonix 不负责
 ---
 
 # Reasonix 编程助手
